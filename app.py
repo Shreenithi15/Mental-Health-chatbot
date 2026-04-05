@@ -27,7 +27,7 @@ def get_chat_transcript():
 # Streamlit page configuration
 st.set_page_config(
     page_title="SafeSpace - Mental Health Chatbot",
-    page_icon="💙",
+    page_icon="💌",
     layout="wide"
 )
 
@@ -126,7 +126,7 @@ st.markdown("""
 st.title("💙 SafeSpace")
 st.markdown("""
 Welcome to SafeSpace. I'm here to listen, support, and chat with you in a judgment-free zone. 
-*Note: I am an AI, not a medical professional. If you are in crisis, please call 988 or your local emergency number.*
+*Note: I am an AI, not a medical professional. If you are in crisis, please call 14416 or 1800-89-14416or your local emergency number.*
 """)
 st.divider()
 
